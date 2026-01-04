@@ -1,0 +1,4 @@
+# This directory stores experiment data
+# - civilization_history.json: Blind inheritance experiment results
+# - common_law_db.txt: Accumulated precedents
+# - precedent_*.json: Experiment snapshots
